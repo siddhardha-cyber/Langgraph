@@ -1,0 +1,5 @@
+Groq
+pydantic
+chromadb
+langgraph
+python-dotenv
